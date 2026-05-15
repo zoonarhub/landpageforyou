@@ -163,21 +163,23 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function collectData() {
+    wizData.agency_id = '23a60792-84a5-4663-aca7-97c5285a9df1';
     wizData.nome = document.getElementById('wNome')?.value || '';
     wizData.whatsapp = document.getElementById('wWhatsapp')?.value || '';
     wizData.email = document.getElementById('wEmail')?.value || '';
     wizData.empresa = document.getElementById('wEmpresa')?.value || '';
     wizData.segmento = document.getElementById('wSegmento')?.value || '';
     wizData.cidade = document.getElementById('wCidade')?.value || '';
-    wizData.tamanho_empresa = document.querySelector('#wTamanho .wiz-card-opt.selected')?.dataset.val || '';
+    wizData.tamanho_negocio = document.querySelector('#wTamanho .wiz-card-opt.selected')?.dataset.val || '';
     wizData.faturamento = document.querySelector('#wFaturamento .wiz-card-opt.selected')?.dataset.val || '';
     wizData.tem_instagram = document.getElementById('wInsta')?.checked || false;
     wizData.tem_site = document.getElementById('wSite')?.checked || false;
     wizData.investe_trafego = document.getElementById('wTrafego')?.checked || false;
     wizData.tem_equipe_vendas = document.getElementById('wEquipe')?.checked || false;
     wizData.usa_crm = document.getElementById('wCRM')?.checked || false;
-    wizData.maior_desafio = document.getElementById('wDesafio')?.value || '';
-    wizData.origem = 'landing_page_foryoulab';
+    wizData.desafio = document.getElementById('wDesafio')?.value || '';
+    wizData.origem = 'landing_page_foryoulab'; 
+    wizData.identificador_webhook = 'Landing Page Oficial';
     wizData.timestamp = new Date().toISOString();
   }
 
